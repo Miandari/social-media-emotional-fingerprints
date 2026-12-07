@@ -1,0 +1,14 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Everything in this repository other than the code is licensed under CC BY 4.0: the summary
+data and image layers in the data/ folders, the figures and tables in the output/ folders,
+matched_topic/search_terms.csv, the classifier weights in classifiers/weights/,
+classifiers/example_posts.csv and the prompts in prompts/. The code (the .py files and the
+requirements files) is licensed under the MIT licence in LICENSE.
+
+You may share and adapt this material for any purpose, provided you give appropriate credit
+to the authors of the accompanying paper, indicate whether changes were made, and link to the
+licence.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary: https://creativecommons.org/licenses/by/4.0/

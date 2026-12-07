@@ -1,0 +1,5 @@
+check,emotion,accounts,draws,total_contribution,residual,null_total_contribution_mean,null_total_contribution_sd,p_total_contribution,p_residual,heldout_residual_median,heldout_residual_lo,heldout_residual_hi
+permutation,anger,602,2000,7.86731,3.42995,0.00472495,0.836374,0.00049975,1,,,
+permutation,happiness,602,2000,-10.5748,-2.36828,-0.0166152,0.954446,0.00049975,1,,,
+split_half,anger,602,200,,3.42995,,,,,3.28006,1.2118,5.21685
+split_half,happiness,602,200,,-2.36828,,,,,-2.32116,-4.53608,-0.391005

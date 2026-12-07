@@ -1,0 +1,12 @@
+# Replies on X
+
+Reproduces **Supplementary Note 5**.
+
+The main analysis leaves out replies on X because their Instagram counterparts could not be collected (Methods 1.2). Here the 50,472 in-window X replies from 572 of the 602 accounts are added to each account's X shares and the gap decomposition of Figure 5 is refitted; both fits and their difference use the same 2,000 account resamples. The judge labelled every reply for emotion, reactivity and self-presentation, so replies enter as fully observed counts while the 108,734 non-replies keep their own label correction (Methods 2.4). The post-type contrasts compare, within accounts, the share of emotional posts that express anger or happiness among replies, quote-tweets and other X posts, using the judge's emotion labels for every post. Both files are final tables, so there is no `analysis.py`.
+
+| File | Contents |
+| --- | --- |
+| `data/note5_decomposition.csv` | `comparison`: `without_replies` (as in Figure 5), `with_replies`, or `paired_change` (with minus without). Then `accounts` (602), `emotion`, and `quantity` (the anger and happiness rows of Supplementary Table 2, in the same units: see [`../gap_decomposition`](../gap_decomposition)). Then `estimate`, plus `ci_lo` and `ci_hi`, the 2.5th and 97.5th percentiles over the 2,000 resamples. |
+| `data/note5_post_type_contrasts.csv` | `post_type`: `reply`, `quote_tweet` (non-reply quote-tweets), `other` (neither), `reply_minus_quote_tweet` or `reply_minus_other`. `posts` is the number of posts of the type, `accounts_with_posts` the accounts with at least one, and `accounts` the accounts in the mean (at least one emotional post of the type, or of both types for a difference). `estimate`, `ci_lo` and `ci_hi` give the mean over accounts of the emotion's share of emotional posts (%) or of the within-account difference (pp), with intervals from 2,000 account resamples. |
+
+A reply that embeds a quote counts as a reply in the post-type contrasts. In the decomposition it also counts towards quote-tweeting, which Figure 5 measures by the quote flag on every post. `from_labels.py` reads `labels/matched_user/x_with_replies.csv.gz` and checks that its non-replies are exactly the main X posts. It then adds the replies' judge counts to each account's X cell through `cell_estimates(..., census_totals=...)` in `label_correction/estimator.py`, and refits with `gap_decomposition/model.py`.

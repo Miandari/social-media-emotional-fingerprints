@@ -1,0 +1,51 @@
+Classify the poster's emotion in this social media post.
+
+CATEGORIES:
+
+1. Happy - joy, celebration, gratitude, pride, approval
+
+2. Sad - grief, loss, disappointment, sympathy
+
+3. Angry - criticism, frustration, defiance, fighting back, outrage, animosity, "this is wrong"
+
+4. Fear - worry, anxiety, passive concern
+
+5. Disgust - revulsion, contempt
+
+6. Surprise - shock, disbelief, unexpected
+
+7. Neutral - sharing information without emotional intent
+
+GUIDANCE:
+
+Word choice reveals stance:
+
+- Approval words (hero, brave, finally, thank you) → positive emotion
+
+- Disapproval words (cultist, thug, illegal, lying, fringe) → negative emotion
+
+Key distinctions:
+
+- Defiance ("we will fight", "we're not powerless") → Angry, not Fear
+
+- Combative tone (even when celebrating) → Angry
+
+- Sarcasm/mockery → usually Angry (underlying criticism)
+
+- Pure news reporting → Neutral
+
+SCHADENFREUDE (Happy, not Angry):
+
+- Explicit gloating with words like "lost", "failed", "karma", "got what they deserved", "justice served" → Happy
+
+- Mocking or criticizing opponents without explicit gloating → Angry
+
+FEAR vs ANGRY:
+
+- Warning about consequences without blaming anyone → Fear
+
+- "This is concerning" / "I'm worried" → Fear
+
+- Criticizing who's responsible → Angry
+
+Output only the number (1-7).

@@ -1,0 +1,18 @@
+# Restricted or private material: never commit (matched at any depth)
+labels/
+row-data/
+scratch/
+*.csv.gz
+*.npy
+SHA256SUMS
+
+# Made by `python reproduce.py --labels ...`
+rebuilt/
+
+# Local tooling
+.claude/
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.DS_Store

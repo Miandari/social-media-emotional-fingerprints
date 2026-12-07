@@ -1,0 +1,7 @@
+first,second,classes,posts,agreements
+stored,run_a,4,1500,1238
+stored,run_a,7,1500,1229
+stored,run_b,4,1500,1246
+stored,run_b,7,1500,1231
+run_a,run_b,4,1500,1303
+run_a,run_b,7,1500,1291

@@ -1,0 +1,13 @@
+panel,behaviour,emotion,scope,accounts,line_start_pct,line_end_pct
+fig3a_anger_x,reactivity,anger,x,601,-5.0,95.0
+fig3b_anger_instagram,reactivity,anger,instagram,601,-6.0,76.0
+fig3c_anger_x_minus_instagram,reactivity,anger,x_minus_instagram,601,-44.0,80.0
+fig3d_happiness_x,reactivity,happiness,x,601,-5.0,95.0
+fig3e_happiness_instagram,reactivity,happiness,instagram,601,-6.0,76.0
+fig3f_happiness_x_minus_instagram,reactivity,happiness,x_minus_instagram,601,-44.0,80.0
+fig4a_anger_x,self_presentation,anger,x,601,-3.0,94.0
+fig4b_anger_instagram,self_presentation,anger,instagram,601,-8.0,100.0
+fig4c_anger_x_minus_instagram,self_presentation,anger,x_minus_instagram,601,-80.0,56.0
+fig4d_happiness_x,self_presentation,happiness,x,601,-3.0,94.0
+fig4e_happiness_instagram,self_presentation,happiness,instagram,601,-8.0,100.0
+fig4f_happiness_x_minus_instagram,self_presentation,happiness,x_minus_instagram,601,-80.0,56.0

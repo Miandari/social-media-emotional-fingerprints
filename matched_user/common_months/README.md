@@ -1,0 +1,12 @@
+# Common posting months
+
+Reproduces **Supplementary Note 1**.
+
+Accounts post more often on X, so the 200-post cap covers a shorter and more recent period there than on Instagram (Methods 1.2). This analysis repeats the X − Instagram comparison of Figure 2 using only the calendar months in which an account posted on both platforms, with each share corrected by the account's own label correction (Methods 2.4) over those months only. An account enters a gap when it has at least 10 common-month posts on each platform: 423 accounts for the all-post gaps, not the 498 accounts that posted on both platforms in at least one month. Political and non-political shares are also missing when the classifier expects fewer than one post in their denominator within the common months (the eligibility rule of [`../label_correction`](../label_correction)), which leaves 414–421 accounts. Intervals and bootstrap p-values come from 2,000 account resamples (Supplementary Note 7.4); both files are final tables, so there is no `analysis.py`.
+
+| File | Contents |
+| --- | --- |
+| `data/note1_common_month_gaps.csv` | `comparison`: `common_months` is the mean X − Instagram gap within common months; `change_from_full` is that gap minus the same accounts' gap over all their posts. `measure`: `anger` and `happiness` (shares of emotional posts) and `emotional` (share of all posts that are emotional). `subset`: `all`, `political` or `nonpolitical` posts. Also `accounts`, `estimate`, `ci_lo` and `ci_hi` (pp), and `p_boot`. |
+| `data/note1_posting_spans.csv` | Medians over accounts, for all 602 accounts' posts (`full`) and for the common-month posts of the 498 accounts that have any (`common_month`). Columns: the span of an account's posts on X and on Instagram (days); the median and first and third quartiles of the offset between the median dates of its X and Instagram posts (days, positive when the X posts are more recent); and `over_90_days_pct`, the % of accounts whose offset exceeds 90 days. |
+
+`from_labels.py` reruns the label correction of `label_correction/estimator.py` with posts outside common months masked out (`in_common_month` in `labels/matched_user/post_design.csv.gz`), keeping each account's full-data N/m weight on each platform, and resamples accounts with the saved `common_month_bootstrap` draws in `resampling_draws.npz`. It also summarizes the detached spans in `labels/matched_user/posting_spans.csv`, which carry no account key.

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this repository."
+title: "Code and aggregate data for: Same voices, different emotional fingerprints: The prominence of political anger varies with platform affordances"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: "Miandari Hossein"
+    given-names: "Mostafa"
+    orcid: "https://orcid.org/0009-0006-7041-5633"
+    affiliation: "Department of Psychology, University of Toronto Scarborough"
+  - family-names: "Hutcherson"
+    given-names: "Cendri A."
+    orcid: "https://orcid.org/0000-0002-4441-4809"
+    affiliation: "Department of Psychology, University of Toronto Scarborough"
+repository-code: "https://github.com/Miandari/social-media-emotional-fingerprints"
+keywords:
+  - social media
+  - emotion
+  - political communication
+  - platform affordances
